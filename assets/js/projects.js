@@ -19,7 +19,7 @@ window.PROJECTS = [
       'Friendly money apps crowd one screen with 15+ category chips and calculators, so daily logging turns into a chore. Freelancers juggling Claude, ChatGPT, and Figma alongside Netflix and iCloud+ miss hidden renewals because checking feels like homework.',
     solution:
       'Four channels—Home, Calendar, Statistics, Vault—never more than two levels deep, plus a separate <b>+</b> for 2-tap Quick Add by catalog, receipt scan, or voice. Across three prototypes I swapped a guilt-inducing “68% left” bar for a this-month vs. this-year spending overview, added a floating bubble cluster of active subscriptions, and kept everything on-device behind Face ID, with no bank connection required.',
-    gallery: ['purrse-ia'],
+    gallery: [{ video: 'purrse-demo', poster: 'purrse-demo-poster' }, 'purrse-ia'],
   },
   {
     slug: 'botanik',

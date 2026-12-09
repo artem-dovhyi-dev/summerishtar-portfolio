@@ -179,7 +179,13 @@
       </div>
       <div class="case__gallery">
         ${p.gallery
-          .map((g) => (Array.isArray(g) ? `<div class="case__row">${g.map((n) => figure(n, p.title)).join('')}</div>` : figure(g, p.title)))
+          .map((g) =>
+            Array.isArray(g)
+              ? `<div class="case__row">${g.map((n) => figure(n, p.title)).join('')}</div>`
+              : g.video
+                ? `<figure class="reveal video"><video src="assets/video/${g.video}.mp4" poster="${img(g.poster)}" autoplay muted loop playsinline preload="metadata" aria-label="${p.title} prototype demo"></video></figure>`
+                : figure(g, p.title)
+          )
           .join('')}
       </div>
       <a class="case__next" href="#work/${next.slug}"><small>Next project</small><strong>${next.title}</strong></a>

@@ -116,7 +116,7 @@ window.PROJECTS = [
     slug: 'global-double-degree',
     title: 'Global Academy',
     subtitle: 'Multi-Market Brand & Digital System',
-    impact: '3 → 12 → 24+ Students (8× Cohort Growth) • 2-Year Multi-Market Drive',
+    impact: '3 → 12 → 20 Students (4× First-Term Growth) • 2-Year Multi-Market Drive',
     tags: ['Campaign', 'Branding'],
     discipline: 'Merch · Signage · Print',
     client: 'Global Academy at Siam University',
@@ -124,7 +124,7 @@ window.PROJECTS = [
     cover: 'gdd-cover',
     tone: '#5b3fc4',
     intro:
-      'Over two years, I helped scale an international double-degree program (Thai–Australian &amp; Thai–Canadian pathways) from <b>3 students</b> to <b>12 the next term</b>, and <b>double again</b> the following intake. I produced stakeholder pitch decks, multi-market campaign visuals, event booths, signage, uniforms, and branded merchandise. Every touchpoint was built around clear business and enrollment objectives—turning curiosity at fairs and pitches into committed cohorts.',
+      'Over two years, I helped scale an international double-degree program (Thai–Australian &amp; Thai–Canadian pathways) from <b>3 students</b> to <b>12 the next term</b> (4×), reaching <b>20 students</b> in the following intake. I produced stakeholder pitch decks, multi-market campaign visuals, event booths, signage, uniforms, and branded merchandise. Every touchpoint was built around clear business and enrollment objectives—turning curiosity at fairs and pitches into committed cohorts.',
     gallery: ['gdd-merch', 'gdd-print'],
   },
   {

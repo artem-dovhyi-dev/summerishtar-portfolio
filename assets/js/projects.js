@@ -2,6 +2,26 @@
 // To add a project: drop images into assets/img and add an entry below.
 window.PROJECTS = [
   {
+    slug: 'purrse',
+    title: 'Purrse',
+    subtitle: 'Calm fintech & subscription tracker',
+    impact: 'Interactive Beta Prototype • Native iOS Build in Progress',
+    tags: ['Product'],
+    discipline: 'JTBD research · 8pt design system · 3 prototypes · Figma specs',
+    client: 'Self-initiated product (iOS)',
+    year: '2026',
+    cover: 'purrse-cover',
+    hero: 'purrse-screens',
+    tone: '#1fb57a',
+    intro:
+      'Designed Purrse, a calm iOS tracker that helps freelance designers spot silent AI-tool burn and everyday spending in <b>under 15 seconds</b>—with zero bank logins. I led the JTBD research, information architecture, an 8pt design system, and three interactive prototypes; the native app is now being built in Expo.',
+    problem:
+      'Friendly money apps crowd one screen with 15+ category chips and calculators, so daily logging turns into a chore. Freelancers juggling Claude, ChatGPT, and Figma alongside Netflix and iCloud+ miss hidden renewals because checking feels like homework.',
+    solution:
+      'Four channels—Home, Calendar, Statistics, Vault—never more than two levels deep, plus a separate <b>+</b> for 2-tap Quick Add by catalog, receipt scan, or voice. Across three prototypes I swapped a guilt-inducing “68% left” bar for a this-month vs. this-year spending overview, added a floating bubble cluster of active subscriptions, and kept everything on-device behind Face ID, with no bank connection required.',
+    gallery: ['purrse-ia'],
+  },
+  {
     slug: 'botanik',
     title: 'Botanik',
     subtitle: 'Your botanical beverage next door',

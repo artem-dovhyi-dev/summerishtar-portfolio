@@ -107,7 +107,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   margin-bottom: clamp(28px, 4vw, 48px);
 }
 .status { display: inline-flex; align-items: center; gap: 8px; color: var(--ink); }
-.status i { width: 8px; height: 8px; border-radius: 50%; background: #2bb673; box-shadow: 0 0 0 0 rgba(43, 182, 115, 0.5); animation: ping 2s infinite; }
+.status i { flex: none; width: 8px; height: 8px; border-radius: 50%; background: #2bb673; box-shadow: 0 0 0 0 rgba(43, 182, 115, 0.5); animation: ping 2s infinite; }
 @keyframes ping { 70% { box-shadow: 0 0 0 10px rgba(43, 182, 115, 0); } 100% { box-shadow: 0 0 0 0 rgba(43, 182, 115, 0); } }
 .hero__title {
   font-size: clamp(36px, 5.4vw, 88px);
@@ -251,7 +251,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 }
 .stats li { padding: 28px 20px 0 0; display: flex; flex-direction: column; gap: 6px; }
 .stats li + li { padding-left: 20px; border-left: 1px solid var(--line); }
-.stats b { font-size: clamp(32px, 4vw, 60px); font-weight: 500; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
+.stats b { font-size: clamp(26px, 2.8vw, 44px); font-weight: 500; letter-spacing: -0.04em; line-height: 1; font-variant-numeric: tabular-nums; }
 .stats span { color: var(--muted); font-size: 14px; }
 
 /* ---------- PROCESS ---------- */
@@ -334,6 +334,7 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   font-size: 14px; color: rgba(251, 248, 242, 0.55);
   position: relative; z-index: 1;
 }
+.contact__bottom a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; margin: -12px -4px 0; }
 .contact__bottom a:hover { color: var(--paper); }
 .contact__giant {
   position: absolute; left: 50%; bottom: -0.2em; transform: translateX(-50%);
@@ -412,7 +413,8 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
 .cursor.on { opacity: 1; }
 .cursor.big { width: 84px; height: 84px; margin: -42px 0 0 -42px; }
 .cursor.big span { opacity: 1; }
-@media (hover: none), (pointer: coarse) { .cursor { display: none; } }
+.cursor { display: none; }
+@media (hover: hover) and (pointer: fine) { .cursor { display: grid; } }
 
 /* ---------- REVEAL ---------- */
 .reveal { opacity: 0; transform: translateY(28px); transition: opacity 1s var(--ease), transform 1s var(--ease); }
@@ -433,17 +435,36 @@ em { font-family: var(--serif); font-style: italic; font-weight: 400; letter-spa
   .card, .card.wide, .card.narrow { grid-column: span 12; }
   .card .card__media, .card.wide .card__media, .card.narrow .card__media { aspect-ratio: 4 / 3; }
   .about__body, .case__meta, .case__cols { grid-template-columns: 1fr; }
-  .stats { grid-template-columns: 1fr 1fr; }
-  .stats li:nth-child(3) { border-left: 0; padding-left: 0; }
+  .stats { grid-template-columns: 1fr; }
+  .stats li { padding: 24px 0; }
+  .stats li + li { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
   .steps { grid-template-columns: 1fr 1fr; }
   .xp li { grid-template-columns: 1fr auto; }
   .xp__role { grid-column: 1 / -1; grid-row: 2; }
 }
-@media (max-width: 640px) {
+@media (max-width: 767px) {
   .badge { display: none; }
+}
+@media (max-width: 640px) {
   .steps { grid-template-columns: 1fr; }
   body { font-size: 16px; }
-  .nav__links a:not(.nav__cta) { display: none; }
+  /* Mobile header: one frosted bar, logo + CTA on top, section jump links below */
+  .nav {
+    inset: 0 0 auto; flex-wrap: wrap; row-gap: 6px; justify-content: flex-start;
+    padding: 10px var(--pad) 6px;
+    background: rgba(244, 240, 232, 0.82);
+    backdrop-filter: blur(14px) saturate(1.4);
+    -webkit-backdrop-filter: blur(14px) saturate(1.4);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav::after { content: ''; order: 2; flex-basis: 100%; height: 0; }
+  .nav__links { display: contents; }
+  .nav__links .nav__cta { order: 1; margin-left: auto; padding: 9px 16px; border-radius: 999px; }
+  .nav__links a:not(.nav__cta) { order: 3; padding: 8px 12px; font-size: 14px; color: var(--muted); }
+  .nav__links a:not(.nav__cta):first-child { margin-left: -12px; }
+  .nav__logo { background: none; border: 0; padding: 4px 0; backdrop-filter: none; -webkit-backdrop-filter: none; }
+  section[id], footer[id] { scroll-margin-top: 110px; }
+  .hero { padding-top: 132px; }
   .card__chips { opacity: 1; transform: none; }
   .case__scroll { inset: 0; border-radius: 0; }
   .copy { padding-left: 16px; gap: 8px; font-size: clamp(13px, 3.8vw, 15px); }

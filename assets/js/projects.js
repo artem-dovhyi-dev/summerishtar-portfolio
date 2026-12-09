@@ -1,4 +1,4 @@
-// All project content lives here. Copy is taken from Summer's PDF portfolio.
+// All project content lives here. Copy follows the Dec 2026 voice audit (impact + deliverables + craft).
 // To add a project: drop images into assets/img and add an entry below.
 window.PROJECTS = [
   {
@@ -11,11 +11,7 @@ window.PROJECTS = [
     hero: 'botanik-cans',
     tone: '#a9cdf0',
     intro:
-      'As a health-conscious generation and market rise, I developed a zero-sugar sparkling botanical beverage sourced directly from European organic farms.',
-    problem:
-      'The European non-alcoholic beverage market is highly saturated, and the brand wants to differentiate itself from clinical wellness supplements and standard soda alternatives, while maintaining a sophisticated lifestyle yet fun appeal for Millennial and Gen Z consumers.',
-    solution:
-      'I produced a clean and healthy brand system that positions Botanik as an exclusive botanical drink, featuring a sleek, matte-finish slim can. The design resonates with nature, contrasting with refreshing, minimalist botanical illustrations of elegant fruits. Drawing on Roman heritage, it turns a modern, on-the-go aluminum can into something that stays connected to its European roots.',
+      'Built a zero-sugar European botanical beverage identity, slim-can packaging, and minimalist fruit illustrations—blending Roman heritage cues with clean Gen Z shelf appeal.',
     gallery: [['botanik-cover', 'botanik-cherry', 'botanik-elder']],
   },
   {
@@ -27,30 +23,27 @@ window.PROJECTS = [
     cover: 'lanna-cover',
     tone: '#c9b27c',
     intro:
-      'An export-ready line of premium, alcohol-free botanical infusion beverages sourced from the high-altitude heritage estates of Northern Thailand.',
-    problem:
-      'Many Southeast Asian agricultural products are packaged using generic aesthetics that fail to reflect their cultural roots, sacrificing history and meaning to appeal to the masses. To ensure the brand feels seamless in international and luxury urban retail markets, I honored local agricultural heritage to compete directly with global beverage brands.',
-    solution:
-      'I elevated the regional agricultural narrative into the luxury non-alcoholic spirits category, highlighting authentic cultural cues. I conceptualized a heavy flint glass bottle finished with a highly detailed, antique bronze-foiled crest on textured paper. This design transforms a local agricultural export into a prestige, timeless FMCG product ready for global shelves.',
+      'Elevated Northern Thailand heritage botanicals into an export-ready luxury non-alcoholic spirit using heavy flint glass and bronze-foiled crests that rival global shelves.',
     gallery: ['lanna-hands'],
   },
   {
     slug: 'pepsi-gen-z',
     title: 'Pepsi Gen Z Thailand',
     subtitle: 'Limited edition campaign',
+    impact: 'High-Traffic Bangkok Activation • 3-Pillar Limited Edition',
     tags: ['Packaging', 'Campaign', 'Illustration'],
     discipline: 'Campaign · Packaging · Illustration',
     cover: 'pepsi-cover',
     tone: '#1d5fbf',
     intro:
-      'I proposed a campaign celebrating Gen Z as our top fanbase by launching limited edition items in a high-traffic area of Bangkok. The collection featured three core themes: The Influencers, The Artists, and The Musicians, each designed to reflect Gen Z’s creativity and identity.',
+      'Designed a limited-edition merchandise and packaging series (<em>The Influencers, The Artists, The Musicians</em>) tailored for high-traffic Bangkok Gen Z hotspots. Exploring subculture visual codes let me translate Pepsi’s global energy into collectible pieces young audiences actually wanted to share.',
     gallery: ['pepsi-system'],
   },
   {
     slug: 'lays-extra-chili',
     title: 'Lay’s Thailand',
     subtitle: 'Commercial Brand & Launch System',
-    impact: '+30% Engagement • +15% Sales Growth',
+    impact: 'Nationwide 7-Eleven Thailand Rollout • Seasonal Social Buzz',
     tags: ['Packaging', 'Campaign'],
     discipline: 'Packaging · Moodboards · Merch',
     year: '2023',
@@ -58,9 +51,7 @@ window.PROJECTS = [
     cover: 'lays-cover',
     tone: '#c8f02a',
     intro:
-      'During my time working with the PepsiCo Creative Team in Thailand, I had the exciting opportunity to contribute to the launch of a limited-edition flavor for Lay’s Thailand: Sour & Spicy Extra Chili, in 2023.',
-    solution:
-      'I was involved from the early conceptual phase, helping shape the product’s creative direction by building on previous successful flavors. My responsibilities included brainstorming moodboards, sketching packaging layouts, and refining the design to align with both brand standards and local consumer appeal.',
+      'Partnered with PepsiCo Thailand to launch a limited-edition local flavor—<b>Lay’s Sour &amp; Spicy Extra Chili</b>—rolling out nationwide across <b>7-Eleven Thailand</b> stores. I produced early moodboards, packaging layout explorations, and shelf-ready key visuals that sparked organic social sharing at launch. By studying past top-selling Thai flavors, I balanced bold local spice cues with PepsiCo’s strict global brand standards.',
     gallery: ['lays-merch'],
   },
   {
@@ -72,7 +63,7 @@ window.PROJECTS = [
     cover: 'sprout-cover',
     tone: '#4f6a52',
     intro:
-      'A quiet, botanical identity for Sprout, a jewelry label: a sprouting-stem mark and S J monogram, an earthy palette of sage, sand and bronze, and a full set of packaging, wax seals and thank-you cards.',
+      'Crafted a quiet botanical identity—sprouting-stem mark, SJ monogram, wax seals, and tactile stationery—giving a boutique jewelry label a cohesive unboxing ritual.',
     gallery: ['sprout-stationery', ['sprout-model', 'sprout-pack'], 'sprout-green'],
   },
   {
@@ -84,29 +75,28 @@ window.PROJECTS = [
     cover: 'singha-cover',
     tone: '#c876b4',
     intro:
-      'A concept exploring new flavor extensions for Singha through a limited Apple Cider Edition featuring mangosteen, juicy apple, and sour marian plum. Designed to appeal to younger markets while honoring Singha’s legacy as Thailand’s first premium lager.',
+      'Proposed a limited-edition flavor extension (mangosteen, apple, marian plum) with vibrant packaging and social visuals that bridge Singha’s heritage lager legacy to younger drinkers.',
     gallery: ['singha-social'],
   },
   {
     slug: 'bts-rebrand',
     title: 'Rebranding BTS Skytrain',
     subtitle: 'University × BTS collaboration',
+    impact: 'University × BTS Collaboration • Commuter Experience System',
     tags: ['Branding'],
     discipline: 'Identity · Card system · Team project',
     cover: 'bts-cover',
     hero: 'bts-system',
     tone: '#e94a2a',
     intro:
-      'The “BTS Train” project was set by my university in collaboration with BTS. Our teacher told us it would be a team effort, and my team of three girls rebranded the skytrain into something more playful and mesmerizing.',
-    solution:
-      'Everyday life in Bangkok can be busy, stressful and tiring. It was time to bring back the concept of the “land of smiles” and make transportation more than just “transportation”: a place where people feel a connection, and that boosts your energy. Fun fact: we leaned into orange because it makes you feel energized and enthusiastic.',
+      'Co-led a 3-designer team to rebrand Bangkok’s BTS Skytrain identity, card system, and commuter touchpoints. We explored color psychology—anchoring on energizing orange—to transform a stressful daily commute into a warmer, “Land of Smiles” brand experience.',
     gallery: ['bts-cover', 'bts-train', 'bts-cards'],
   },
   {
     slug: 'global-double-degree',
     title: 'Global Academy',
     subtitle: 'Multi-Market Brand & Digital System',
-    impact: '+30% Enrollment Across 8 Markets',
+    impact: '3 → 12 → 24+ Students (8× Cohort Growth) • 2-Year Multi-Market Drive',
     tags: ['Campaign', 'Branding'],
     discipline: 'Merch · Signage · Print',
     client: 'Global Academy at Siam University',
@@ -114,9 +104,7 @@ window.PROJECTS = [
     cover: 'gdd-cover',
     tone: '#5b3fc4',
     intro:
-      'Created promotional and branded materials for an international double-degree bachelor program offering Thai–Australian and Thai–Canadian pathways.',
-    solution:
-      'Designed everything from event signage and uniforms to booth displays, lanyards, umbrellas, and marketing visuals to boost visibility and student interest.',
+      'Over two years, I helped scale an international double-degree program (Thai–Australian &amp; Thai–Canadian pathways) from <b>3 students</b> to <b>12 the next term</b>, and <b>double again</b> the following intake. I produced stakeholder pitch decks, multi-market campaign visuals, event booths, signage, uniforms, and branded merchandise. Every touchpoint was built around clear business and enrollment objectives—turning curiosity at fairs and pitches into committed cohorts.',
     gallery: ['gdd-merch', 'gdd-print'],
   },
   {
@@ -128,9 +116,7 @@ window.PROJECTS = [
     cover: 'illus-cover',
     tone: '#e8604c',
     intro:
-      'These are some of the personal projects and commissions I’ve worked on over the past years. Since I love good stories, my style feels hand-made, emotion-driven, and personal. Getting people to dive into my work brings me unlimited joy.',
-    solution:
-      'There are also a few campaigns in my home city that I joined, which contributed a lot to the community. The pandemic years were rough and I got a chance to help.',
+      'Created hand-drawn storyboards, posters, and community campaign visuals during the pandemic. My illustration work focuses on warm, emotion-driven storytelling that helps urgent messages feel human and approachable.',
     gallery: ['illus-tarot', 'illus-women', 'illus-campaigns'],
   },
   {
@@ -142,38 +128,34 @@ window.PROJECTS = [
     cover: 'product-cover',
     tone: '#2b2b2b',
     intro:
-      'The theme is butterflies, angels, flowers, and lime (my favorite things). Streetwear and eco-friendly products were on the rise in 2022.',
-    solution:
-      'This personal project puts me in the shoes of the fashion industry, focused on the elegance and edginess of young women. I saw abstracts coming back, so I designed these in a style you can wear in your everyday life.',
+      'Designed an eco-friendly streetwear capsule featuring botanical, butterfly, and abstract graphics for everyday apparel. Explored how editorial illustration translates cleanly onto wearable print production.',
     gallery: [['product-tote', 'product-flower']],
   },
   {
     slug: 'concept-art-animation',
     title: 'Concept Art & Animation',
     subtitle: 'Pencell Animation Studio',
+    impact: 'Intern → Lead Concept Artist (2018–2021) • Broadcast & Story Worlds',
     tags: ['Motion', 'Illustration'],
     discipline: 'Characters · Wardrobe · Scenes · Colour',
     year: '2018–2021',
     cover: 'anim-cover',
     tone: '#c9b6e4',
     intro:
-      'My first job was as an intern at Pencell Animation Studio. Being the rookie, I kept sharpening my skills and got to work in small roles on our big animation projects, always creating characters, wardrobe, scenes, and shading colors.',
-    solution:
-      'My directors came to fully trust me with a project’s aesthetic and how the story’s scenes should take place, and I developed a good sense of my clients’ and viewers’ taste. I grew from Colorist Intern (Tori Travel, 2018) to Lead Concept Artist (Ywat Hlay – RACHEL, 2021).',
+      'Grew from Colorist Intern (<em>Tori Travel</em>, 2018) to Lead Concept Artist (<em>Ywat Hlay – RACHEL</em>, 2021), delivering character designs, wardrobe, environments, and color scripts. Directing scene mood taught me how visual storytelling guides audience emotion before a single line of dialogue.',
     gallery: ['anim-timeline'],
   },
   {
     slug: 'social-media',
     title: 'Social Media Graphics',
     subtitle: 'Idea Planet agency',
+    impact: '22 Client Brands • 6 Daily Campaign Assets',
     tags: ['Campaign'],
     discipline: 'Social · Agency · 22 brands',
     cover: 'social-cover',
     tone: '#7fb6d8',
     intro:
-      'I was hired by the Idea Planet agency as one of their graphic designers, producing 6 graphic visuals daily. It was a fast-paced and intense environment, but even with all the pressure I finished my tasks and received good feedback from clients and my boss.',
-    solution:
-      'I handled 22 brands in a month and learned so much about Myanmar businesses and agency life.',
+      'Produced <b>6 high-converting social visuals daily</b> across <b>22 active brands</b> in a fast-paced 30-day agency sprint. Navigating Myanmar’s diverse consumer markets sharpened my speed, visual hierarchy, and ability to switch brand voices on demand without dropping craft.',
     gallery: ['social-grid'],
   },
 ];
